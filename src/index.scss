@@ -1,0 +1,12 @@
+// =============================================================
+//  index.scss – de enige stylesheet van het portfolio
+// -------------------------------------------------------------
+//  Volgorde is belangrijk:
+//   1. eigen variabelen  (overschrijven de standaard van Bootstrap)
+//   2. Bootstrap zelf    (gebruikt onze variabelen)
+//   3. eigen styling     (kleine extra's met SASS-nesting)
+// =============================================================
+
+@import 'styles/variables';
+@import 'bootstrap/scss/bootstrap';
+@import 'styles/custom';
