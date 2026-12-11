@@ -14,6 +14,7 @@ import ProjectCard from '../components/ProjectCard.jsx'
 import NotFound from './NotFound.jsx'
 import usePageTitle from '../hooks/usePageTitle.js'
 import projects from '../data/projects.js'
+import asset from '../utils/asset.js'
 
 /*
  * Detailpagina van één project.
@@ -105,7 +106,7 @@ function ProjectDetail() {
                 <Row xs={1} md={2} className="g-3">
                   {project.screenshots.map((src) => (
                     <Col key={src}>
-                      <img src={src} alt={`Screenshot van ${project.titel}`} className="img-fluid rounded-3 shadow-sm" />
+                      <img src={asset(src)} alt={`Screenshot van ${project.titel}`} className="img-fluid rounded-3 shadow-sm" />
                     </Col>
                   ))}
                 </Row>

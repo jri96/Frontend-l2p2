@@ -3,6 +3,8 @@
 Mijn persoonlijke portfolio, gebouwd voor **Frontend leerjaar 2, periode 2 – opdracht 2a (Portfolio)**.
 Ik gebruik deze website om te laten zien wat ik kan als ik solliciteer voor een stage.
 
+🌐 **Live:** https://jri96.github.io/Frontend-l2p2/
+
 **Gebouwd met:** React · Vite · React Bootstrap · React Router · SASS · Motion · React Hook Form · Bootstrap Icons
 
 ![Homepage](docs/screenshots/01-home.png)
@@ -13,6 +15,7 @@ Ik gebruik deze website om te laten zien wat ik kan als ik solliciteer voor een 
 
 ```
 Frontend-l2p2/
+├── .github/workflows/        ← automatisch online zetten op GitHub Pages
 ├── docs/
 │   ├── wireframes/              ← wireframes van alle pagina's (svg + png)
 │   └── screenshots/             ← screenshots van de opgeleverde site
@@ -21,6 +24,7 @@ Frontend-l2p2/
 │   ├── components/              ← herbruikbare onderdelen (navbar, footer, cards, tijdlijn …)
 │   ├── data/                    ← ALLE INHOUD van de site (hier pas je teksten aan!)
 │   ├── hooks/                   ← eigen React hooks (paginatitel, licht/donker thema)
+│   ├── utils/                   ← hulpfuncties (asset: links naar /public die ook op GitHub Pages werken)
 │   ├── pages/                   ← de pagina's (Home, Projecten, ProjectDetail, Over mij, Contact, 404)
 │   ├── styles/
 │   │   ├── _variables.scss      ← eigen Bootstrap-variabelen (kleuren, fonts, hoeken, schaduw)
@@ -42,6 +46,12 @@ npm run dev      # ontwikkelserver starten → http://localhost:5173
 npm run build    # productieversie maken in de map dist/
 npm run lint     # code controleren met oxlint
 ```
+
+### Online zetten (GitHub Pages)
+
+Bij elke push naar `main` bouwt GitHub de site automatisch en zet hem online
+(zie `.github/workflows/deploy.yml`). Na ongeveer een minuut staat de nieuwe versie op
+https://jri96.github.io/Frontend-l2p2/. De voortgang zie je op GitHub onder het tabblad **Actions**.
 
 ---
 

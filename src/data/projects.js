@@ -57,7 +57,7 @@ const projects = [
     ],
     links: {
       github: 'https://github.com/jri96/Frontend-l2p2',
-      live: '',
+      live: 'https://jri96.github.io/Frontend-l2p2/',
     },
     uitgelicht: true,
     icoon: 'bi-person-badge',

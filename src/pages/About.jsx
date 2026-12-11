@@ -13,6 +13,7 @@ import education from '../data/education.js'
 import experience from '../data/experience.js'
 import skills from '../data/skills.js'
 import hobbies from '../data/hobbies.js'
+import asset from '../utils/asset.js'
 
 function About() {
   usePageTitle('Over mij')
@@ -48,7 +49,7 @@ function About() {
                 </p>
               ))}
               {profile.cv && (
-                <Button href={profile.cv} download className="mt-2">
+                <Button href={asset(profile.cv)} download className="mt-2">
                   <i className="bi bi-download me-2" aria-hidden="true" />
                   Download mijn cv
                 </Button>

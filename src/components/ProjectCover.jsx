@@ -1,3 +1,4 @@
+import asset from '../utils/asset.js'
 /*
  * Afbeelding bovenaan een project.
  * - Heeft het project een "afbeelding" in projects.js? Dan wordt die getoond.
@@ -9,7 +10,7 @@ function ProjectCover({ project, className = '' }) {
   if (project.afbeelding) {
     return (
       <div className={`project-cover overflow-hidden ${className}`}>
-        <img src={project.afbeelding} alt={`Screenshot van ${project.titel}`} className="w-100 h-100" />
+        <img src={asset(project.afbeelding)} alt={`Screenshot van ${project.titel}`} className="w-100 h-100" />
       </div>
     )
   }

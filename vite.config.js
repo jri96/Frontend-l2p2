@@ -3,6 +3,9 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Op GitHub Pages staat de site op https://jri96.github.io/Frontend-l2p2/
+  // Lokaal (npm run dev) blijft het gewoon http://localhost:5173/
+  base: process.env.GITHUB_PAGES ? '/Frontend-l2p2/' : '/',
   plugins: [react()],
   build: {
     // React + Bootstrap + Motion samen zijn iets groter dan de standaardgrens van 500 kB

@@ -39,7 +39,10 @@ const router = createBrowserRouter([
       { path: '*', element: <NotFound /> },
     ],
   },
-])
+], {
+  // Zorgt dat de routes ook werken als de site in een submap staat (GitHub Pages)
+  basename: import.meta.env.BASE_URL,
+})
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
