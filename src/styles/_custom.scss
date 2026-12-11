@@ -1,0 +1,112 @@
+// =============================================================
+//  Eigen styling (bovenop Bootstrap)
+// -------------------------------------------------------------
+//  Zo min mogelijk eigen CSS: alleen voor dingen die Bootstrap
+//  niet heeft. Hier zie je SASS-nesting en variabelen in actie.
+// =============================================================
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden; // nooit een horizontale scrollbar
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  letter-spacing: -.02em;
+}
+
+// ---------- Navigatie ----------
+.navbar {
+  backdrop-filter: blur(10px);
+  background-color: rgba(var(--bs-body-bg-rgb), .85);
+
+  .nav-link {
+    font-weight: 500;
+
+    &.active {
+      color: $primary;
+    }
+  }
+}
+
+// ---------- Hero op de homepage ----------
+.hero {
+  background:
+    radial-gradient(circle at 15% 20%, rgba($primary, .15), transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba($secondary, .15), transparent 40%);
+
+  .avatar {
+    width: 11rem;
+    height: 11rem;
+    font-size: 3.5rem;
+    background: linear-gradient(135deg, $primary, $secondary);
+  }
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, $primary, $secondary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+// ---------- Project cards ----------
+.project-card {
+  transition: transform .2s ease, box-shadow .2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 2rem rgba($dark, .14);
+  }
+
+  .stretched-link:focus-visible {
+    outline: none;
+  }
+}
+
+.project-cover {
+  aspect-ratio: 16 / 9;
+  font-size: 3rem;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+// ---------- Tijdlijn (opleidingen / werkervaring) ----------
+.timeline {
+  border-left: 3px solid rgba($primary, .25);
+  margin-left: .5rem;
+  padding-left: 1.75rem;
+
+  &-item {
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: calc(-1.75rem - 9px);
+      top: .4rem;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: $primary;
+      box-shadow: 0 0 0 4px var(--bs-body-bg);
+    }
+  }
+}
+
+// ---------- Kleine hulpklassen ----------
+.icon-circle {
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+}
+
+.section-label {
+  font-size: .8rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
